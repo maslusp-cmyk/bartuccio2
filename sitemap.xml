@@ -2,44 +2,86 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.bartuccioconsultoria.com.br/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#servicos</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/servicos/reestruturacao-de-empresas/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#metodo</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/servicos/fluxo-de-caixa/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#setores</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/servicos/viabilidade-economica/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#sobre</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/servicos/reducao-de-custos-e-processos/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#publicacoes</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/servicos/educacao-financeira-e-treinamentos/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.bartuccioconsultoria.com.br/#contato</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/lucro-no-papel-caixa-no-vermelho/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/margem-de-contribuicao-para-gestores/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/como-a-diretoria-deve-acompanhar-o-fluxo-de-caixa/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/mapa-crise-oportunidade-2027/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/como-funciona-diagnostico-inicial/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/artigos/contabilidade-fiscal-vs-gestao-financeira/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bartuccioconsultoria.com.br/privacidade/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>
